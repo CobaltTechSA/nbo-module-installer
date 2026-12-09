@@ -4,10 +4,8 @@
   "type": "library",
   "license": "proprietary",
   "repositories": [
-    {
-        "type": "composer",
-        "url": "https://registry.cobalt.tech"
-    }
+    { "type": "vcs", "url": "git@github.com:CobaltTechSA/ruler.git" },
+    { "type": "vcs", "url": "git@github.com:CobaltTechSA/nbo-core.git" }
   ],
   "require": {
     "php": "^8.3",
